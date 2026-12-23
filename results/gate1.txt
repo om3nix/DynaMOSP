@@ -1,0 +1,1 @@
+Gate 1: 780 updates checked against Dijkstra, 0 mismatches; 299 batches left unreachable vertices; incremental solve mismatches 0

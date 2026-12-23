@@ -1,0 +1,10 @@
+tools/
+data/
+work/
+bin/
+build/
+__pycache__/
+VIVA_NOTES.md
+~$*
+/DynaMOSP_Report.*
+/DynaMOSP_Slides.pptx
